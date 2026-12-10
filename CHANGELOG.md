@@ -2,6 +2,13 @@
 
 The skill version lives in `fix-my-tests/SKILL.md` frontmatter. Earlier releases are recorded by git tags (through `v0.6.0`) and commit history; `v0.7.0` added the public diagnosis line, with mutation (`MUTATE.md`, `PRUNE.md`) added later under the same minor.
 
+## 0.7.2 — 2026-12-10
+
+### Changed
+
+- Restructured `fix-my-tests/` for full [Agent Skills specification](https://agentskills.io/specification) and progressive-disclosure compliance: moved detailed specifications into `references/` (`RISK_METHOD_MATRIX.md`, `PROTOCOL.md`, `MUTATE.md`, `PRUNE.md`, `PRINCIPLES.md`, `VERIFICATION_MAP.md`) and worked template into `assets/TINY.md`, added tables of contents to files over 100 lines, retired redundant `RUN_PROMPT.md`, aligned `metadata.shape: "loader"` + `## Slot map`, and switched frontmatter `description` to third-person trigger framing.
+- Added a compact inline `bill.py` worked example and conditional reference pointers in `SKILL.md` so tiny diagnoses do not preload reference manuals unconditionally.
+
 ## 0.7.1 — 2026-11-12
 
 A patch release: `prune`, `add`, and `prune_and_add` already shipped in 0.7.0. This release tightens how a grant limits the actual action and repairs correctness defects. It adds no new capability.

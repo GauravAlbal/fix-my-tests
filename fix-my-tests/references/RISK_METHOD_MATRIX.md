@@ -1,6 +1,17 @@
 # Fix My Tests — risk / method kernel
 
-**Status:** normative for Fix My Tests v0.7.1. This is a bounded RACS kernel, not a universal risk catalog or an exhaustive assurance-planning engagement.
+**Status:** normative for Fix My Tests v0.7.2. This is a bounded RACS kernel, not a universal risk catalog or an exhaustive assurance-planning engagement.
+
+## Contents
+
+- [Governing law](#governing-law)
+- [1. Discover risks from independent lenses](#1-discover-risks-from-independent-lenses)
+- [2. Risk row — house format](#2-risk-row--house-format)
+- [3. Failure mechanism → required evidence capability](#3-failure-mechanism--required-evidence-capability)
+- [4. Evidence qualification](#4-evidence-qualification)
+- [5. Reconcile the portfolio](#5-reconcile-the-portfolio)
+- [6. Representative analysis without self-certification](#6-representative-analysis-without-self-certification)
+- [7. Progressive depth](#7-progressive-depth)
 
 ## Governing law
 

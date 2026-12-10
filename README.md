@@ -28,7 +28,7 @@ tests that protect nothing       green tests whose expected answer cannot distin
 Plus a verdict per existing test — `QUALIFIED`, `UNQUALIFIED` (hollow, or a common-mode
 change detector), `GAP` — and at most five first moves.
 
-[See a full worked example →](fix-my-tests/examples/TINY.md) — three green tests, one
+[See a full worked example →](fix-my-tests/assets/TINY.md) — three green tests, one
 genuine gap, one test that only asserts its own mock.
 
 A diagnosis stops there. Deleting the hollow tests is a **second, separate step**: it
@@ -40,15 +40,16 @@ unique evidence each removal carries, and every delete must survive a preservati
 
 ```text
 fix-my-tests/
-  SKILL.md               entry point: moment, order, diagnosis/mutation boundary
-  RISK_METHOD_MATRIX.md  risk, failure-mechanism, oracle-independence law
-  PROTOCOL.md            the bounded procedure and the output contract (§14)
-  PRINCIPLES.md          counter-patterns, loaded only when a call is contested
-  VERIFICATION_MAP.md    implementation-ready plan, optional and after diagnosis
-  RUN_PROMPT.md          full execution constraints
-  examples/TINY.md       a worked diagnosis on a three-test repo
-  MUTATE.md              the grant-gated write step (preconditions, ledger, one tranche)
-  PRUNE.md               deletion procedure and preservation proof
+  SKILL.md                            entry point: moment, order, inline example, grant boundary
+  references/
+    RISK_METHOD_MATRIX.md             risk, failure-mechanism, oracle-independence law
+    PROTOCOL.md                       the bounded procedure and the output contract (§14)
+    PRINCIPLES.md                     counter-patterns, loaded only when a call is contested
+    VERIFICATION_MAP.md               implementation-ready plan, optional and after diagnosis
+    MUTATE.md                         the grant-gated write step (preconditions, ledger, one tranche)
+    PRUNE.md                          deletion procedure and preservation proof
+  assets/
+    TINY.md                           a worked diagnosis on a three-test repo
 ```
 
 ## Receipts
@@ -250,7 +251,7 @@ Five rules do most of the work:
 
 Must-not-break properties (authorization, data durability, payment correctness) cannot be offset by passing tests elsewhere. One gap in something critical matters more than a hundred greens on easy stuff.
 
-For the full method, see [`PROTOCOL.md`](fix-my-tests/PROTOCOL.md) and [`RISK_METHOD_MATRIX.md`](fix-my-tests/RISK_METHOD_MATRIX.md).
+For the full method, see [`references/PROTOCOL.md`](fix-my-tests/references/PROTOCOL.md) and [`references/RISK_METHOD_MATRIX.md`](fix-my-tests/references/RISK_METHOD_MATRIX.md).
 
 ## Agent Skills format
 
@@ -265,10 +266,9 @@ uvx --from skills-ref agentskills validate ./fix-my-tests
 | File | Purpose |
 | --- | --- |
 | [`SKILL.md`](fix-my-tests/SKILL.md) | Entry point — tells the agent when and how to run |
-| [`PROTOCOL.md`](fix-my-tests/PROTOCOL.md) | Full analysis procedure |
-| [`RISK_METHOD_MATRIX.md`](fix-my-tests/RISK_METHOD_MATRIX.md) | How to match failure types to the right kind of test |
-| [`RUN_PROMPT.md`](fix-my-tests/RUN_PROMPT.md) | Execution rules and constraints |
-| [`VERIFICATION_MAP.md`](fix-my-tests/VERIFICATION_MAP.md) | Risk → test implementation plan |
+| [`references/PROTOCOL.md`](fix-my-tests/references/PROTOCOL.md) | Full analysis procedure |
+| [`references/RISK_METHOD_MATRIX.md`](fix-my-tests/references/RISK_METHOD_MATRIX.md) | How to match failure types to the right kind of test |
+| [`references/VERIFICATION_MAP.md`](fix-my-tests/references/VERIFICATION_MAP.md) | Risk → test implementation plan |
 
 ## Did it help?
 

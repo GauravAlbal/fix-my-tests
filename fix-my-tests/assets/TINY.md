@@ -4,6 +4,16 @@ A synthetic two-file repo, so the shape is visible without you running anything.
 
 **Instructional assumptions.** This is not a real repository and was not executed. There is no run receipt, no pytest output, and no provider statement. Copy the *shape*, not the product names. Qualifications below follow from the source bytes printed here, under the fixture assumptions stated with EV-02.
 
+## Contents
+
+- [The repo](#the-repo)
+- [What it derives before looking at the tests](#what-it-derives-before-looking-at-the-tests)
+- [Evidence capability, from the failure mechanism](#evidence-capability-from-the-failure-mechanism)
+- [Qualification of the evidence that exists](#qualification-of-the-evidence-that-exists)
+- [Portfolio & the two lists](#portfolio)
+- [First moves & exit](#first-moves-max-5-ordered)
+- [What it refuses to say](#what-it-refuses-to-say)
+
 ---
 
 ## The repo

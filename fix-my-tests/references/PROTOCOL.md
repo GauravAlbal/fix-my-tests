@@ -1,8 +1,27 @@
-# Fix My Tests — live protocol v0.7.1
+# Fix My Tests — live protocol v0.7.2
 
-Status: public protocol, v0.7.1. Diagnosis is read-only by default: this pack derives risks, derives the capability each failure mechanism needs, and qualifies existing evidence. Diagnosis does not modify the target repository. Writing is a separate granted step (`MUTATE.md`) with explicit modes `prune`, `add`, and `prune_and_add`. Optional private extensions (a vacuity corpus audit, a sample-ordering index) are not part of this pack and are never required; public grant-gated mutation is.
+Status: public protocol, v0.7.2. Diagnosis is read-only by default: this pack derives risks, derives the capability each failure mechanism needs, and qualifies existing evidence. Diagnosis does not modify the target repository. Writing is a separate granted step ([MUTATE.md](MUTATE.md)) with explicit modes `prune`, `add`, and `prune_and_add`. Optional private extensions are not part of this pack and are never required; public grant-gated mutation is.
 
-Read `RISK_METHOD_MATRIX.md` as normative method law. This file is written to be followed in order, and a small repository does not need every section: §0–4 and §9–11 are enough for a one-area diagnosis. §5–8 apply when the portfolio or the execution model is in question, and §13 only exists under a mutation grant.
+Read [RISK_METHOD_MATRIX.md](RISK_METHOD_MATRIX.md) as normative method law. Follow sections selectively by task: §0–4 and §9–11 are enough for a one-area diagnosis, §5–8 apply when the portfolio or execution model is in question, and §13 applies only under an explicit mutation grant. Pass-after-fail retries are evidence of flake or invalid instrumentation, not a clean pass, and subagent delegation is strictly read-only.
+
+## Contents
+
+- [Moment & Governing question](#moment)
+- [0. Preserve the operator ask](#0-preserve-the-operator-ask)
+- [1. Orient without letting tests define the problem](#1-orient-without-letting-tests-define-the-problem)
+- [2. Build a bounded risk register first](#2-build-a-bounded-risk-register-first)
+- [3. Derive the evidence capability from the failure mechanism](#3-derive-the-evidence-capability-from-the-failure-mechanism)
+- [4. Map and qualify the existing evidence](#4-map-and-qualify-the-existing-evidence)
+- [5. Reconcile risk coverage before optimizing the suite](#5-reconcile-risk-coverage-before-optimizing-the-suite)
+- [6. Representative test-quality analysis must be risk-driven](#6-representative-test-quality-analysis-must-be-risk-driven)
+- [7. Find waste only after coverage is intelligible](#7-find-waste-only-after-coverage-is-intelligible)
+- [8. Inspect execution, binding, and cadence only when they matter](#8-inspect-execution-binding-and-cadence-only-when-they-matter)
+- [9. Produce consequential dispositions](#9-produce-consequential-dispositions)
+- [10. Answer the operator separately from repair priority](#10-answer-the-operator-separately-from-repair-priority)
+- [11. Choose exactly one first-repair exit](#11-choose-exactly-one-first-repair-exit)
+- [12. Dogfood readout and stop](#12-dogfood-readout-and-stop)
+- [13. Mutation (grant only)](#13-mutation-grant-only)
+- [14. Output contract](#14-output-contract)
 
 ## Moment
 

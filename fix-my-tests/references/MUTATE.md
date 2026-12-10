@@ -1,6 +1,16 @@
-# Fix My Tests — mutate step v0.7.1
+# Fix My Tests — mutate step v0.7.2
 
 Status: public. This file is the pack's **only** write-authority definition. Diagnosis default is read-only. Explicitly granted modes: `prune`, `add`, `prune_and_add`. Everything else in this pack is read-only.
+
+## Contents
+
+- [Preconditions](#preconditions-all-of-them)
+- [Grant × action](#grant--action)
+- [Authorized actions → first mutation](#authorized-actions--first-mutation)
+- [Ledger marks](#ledger-marks)
+- [Tranche](#tranche)
+- [Preservation proof](#preservation-proof-not-optional)
+- [Hard rules](#hard-rules)
 
 ## Preconditions (all of them)
 
