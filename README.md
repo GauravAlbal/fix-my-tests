@@ -276,7 +276,7 @@ It helped if the run changed something you will do: it named a failure your suit
 
 Either way, [tell me what it changed](https://github.com/GauravAlbal/agent-skills/issues/new?template=skill-feedback.yml). A few lines are enough; submissions are public. To get notified of new releases, watch this repository (Watch → Custom → Releases).
 
-Related tools, by the problem they handle: [start here](https://github.com/GauravAlbal).
+[Gaurav Albal](https://www.gauravalbal.com/) · [A free checkout. A locked seating chart.](https://www.gauravalbal.com/fix-my-tests/) · [Other tools](https://github.com/GauravAlbal)
 
 ## Limits
 
